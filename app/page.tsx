@@ -652,14 +652,14 @@ function ContactSection() {
           transition={{ duration: 0.8 }}
           className="max-w-4xl mx-auto"
         >
-          <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold mb-4">
-              <span className="gradient-text">Get In Touch</span>
-            </h2>
-            <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-              Have a project in mind or want to collaborate? I'd love to hear from you!
-            </p>
-          </div>
+           <div className="text-center mb-16">
+             <h2 className="text-4xl sm:text-5xl font-bold mb-4">
+               <span className="gradient-text">Get In Touch</span>
+             </h2>
+             <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+               Have a project in mind or want to collaborate? I&apos;d love to hear from you!
+             </p>
+           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Form */}
@@ -811,10 +811,10 @@ function ContactSection() {
                 </div>
               </div>
 
-              <div className="glass rounded-2xl p-8">
-                <h3 className="text-2xl font-bold mb-4">Let's Work Together</h3>
+                <div className="glass rounded-2xl p-8">
+                <h3 className="text-2xl font-bold mb-4">Let&apos;s Work Together</h3>
                 <p className="text-gray-300 mb-6">
-                  I'm always interested in hearing about new projects and opportunities.
+                  I&apos;m always interested in hearing about new projects and opportunities.
                   Whether you have a question or just want to say hi, feel free to reach out!
                 </p>
                 <div className="flex gap-4">
